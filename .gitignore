@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.packages/
+.env
+.env.*
+data/*
+!data/README.md
+!data/.gitkeep
+runs/
+*.sqlite3
+*.pt
+*.safetensors
+validation-output/

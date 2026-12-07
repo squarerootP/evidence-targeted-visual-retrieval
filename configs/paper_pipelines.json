@@ -1,0 +1,47 @@
+{
+  "scope": "Exploratory configurations selected on historically exposed Visual-RAG v2 questions.",
+  "A_reference": {
+    "targets": "original gated",
+    "candidate_targets": "original rules before captions",
+    "N": 30,
+    "question_weight": 0.5,
+    "whole_evidence_weight": 0.25,
+    "crop_evidence_weight": 0.25,
+    "crop_pooling": "max"
+  },
+  "B_expanded_five_crop": {
+    "targets": "expanded gated",
+    "candidate_targets": "expanded gated",
+    "N": 30,
+    "question_weight": 0.5,
+    "whole_evidence_weight": 0.25,
+    "crop_evidence_weight": 0.25,
+    "crop_pooling": "max"
+  },
+  "C_expanded_crop_free": {
+    "targets": "expanded gated",
+    "candidate_targets": "expanded gated",
+    "N": 60,
+    "question_weight": 0.25,
+    "whole_evidence_weight": 0.75,
+    "crop_evidence_weight": 0,
+    "phrase_pooling": "mean"
+  },
+  "D_expanded_top_two": {
+    "targets": "expanded gated",
+    "candidate_targets": "expanded gated",
+    "N": 30,
+    "question_weight": 0.5,
+    "whole_evidence_weight": 0.25,
+    "crop_evidence_weight": 0.25,
+    "crop_pooling": "top2_mean"
+  },
+  "crop_geometry": {
+    "regions": "four corners and center",
+    "width_fraction": 0.65,
+    "height_fraction": 0.65,
+    "rounding": "ceil",
+    "deduplicate": true
+  },
+  "annotation_sha256": "83e0f5572219c3cb648b7919c6c1cce56ae53ef221acc649da9b1b0bf26fcfe8"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "queries": 374,
+  "configurations": 10,
+  "ranking_and_metric_records": 3740,
+  "reference_top10_lists": 1870,
+  "paired_bootstrap_records": 108,
+  "worker_sha256": "bea0d01861acd76d075a660f0c157c14554e46f02c5688faebd884b7da958539"
+}

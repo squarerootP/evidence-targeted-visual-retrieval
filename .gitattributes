@@ -1,0 +1,2 @@
+# Preserve archived worker bytes so recorded source hashes survive checkout.
+* -text

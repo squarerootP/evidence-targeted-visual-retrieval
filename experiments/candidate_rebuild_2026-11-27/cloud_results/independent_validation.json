@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "queries": 374,
+  "method_records": 1870,
+  "exact_full30_reference_lists": 1122,
+  "paired_bootstrap_records": 20,
+  "worker_sha256": "972ca01d5fe35ad471b5f9612ac681727b6a501c779dd70c13417d789dced63e"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "queries": 374,
+  "species": 372,
+  "models": 20,
+  "ranking_and_metric_records": 1496,
+  "paired_bootstrap_records": 12,
+  "checks": [
+    "input hashes",
+    "species separation",
+    "complete disjoint held-out folds",
+    "training-gradient convergence",
+    "held-out scores and rankings",
+    "all metrics and uncertainty"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "required_unique_images": 11198,
+  "reused_original_images": 10654,
+  "reused_additional_images": 0,
+  "missing_images": 544,
+  "maximum_new_crop_embeddings": 2720,
+  "encoding_limit_images": 600
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scoring_samples": 5610,
+  "fresh_text_samples": 216,
+  "preparation_trials": 6,
+  "sampled_images": 32,
+  "reference_top10_checks": 1122,
+  "worker_sha256": "ebe42706541a126a5663963fcc03e02cf93470b77e54deb986b9915105eb5e34",
+  "scope": "Record coverage and every numerical timing aggregate verified; hardware measurements remain specific to this runtime/sample/cache state."
+}

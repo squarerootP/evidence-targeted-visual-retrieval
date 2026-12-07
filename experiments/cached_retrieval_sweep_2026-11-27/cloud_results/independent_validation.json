@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "queries": 374,
+  "configurations": 117,
+  "rankings_and_metric_records": 43758,
+  "paired_bootstrap_records": 54,
+  "source_hash": "b005532d6bc13d7acecfd6586647c9ba5c8c2aa8efdb9721ddc4870968058fdd"
+}

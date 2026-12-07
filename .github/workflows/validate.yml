@@ -1,0 +1,18 @@
+name: Validate archived research results
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-replay.txt
+      - run: python scripts/fetch_annotations.py
+      - run: python scripts/paper_results.py
+      - run: python scripts/validate_release.py
